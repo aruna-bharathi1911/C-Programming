@@ -23,6 +23,5 @@ int main(){
        else{
         printf("\n\nEnter a value above 0 or Zero");
        }
-
     return 0;
 }
